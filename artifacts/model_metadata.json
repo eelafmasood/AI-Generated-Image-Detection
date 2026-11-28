@@ -1,0 +1,14 @@
+{
+    "project": "AI-Generated Image Detection System",
+    "problem_type": "Binary Classification",
+    "class_mapping": {
+        "0": "Real",
+        "1": "AI-Generated"
+    },
+    "feature_extractor": "facebook/dinov2-small",
+    "embedding_dimension": 384,
+    "best_classifier": "SVM (RBF)",
+    "dataset": "yonsei-dli/CAS3120-2026-Project1_AI-Generated-Image-Detection",
+    "evaluation": "Stratified 80/20 train-test split on all labeled train + validation images",
+    "seed": 42
+}
